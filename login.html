@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="validate">
+        <div class="container" id="signup-container">
+            <h1>Soruban's Learning</h1>
+            <h2>Sign Up</h2>
+            <div class="input-group">    
+                <input type="text" id="signup-name" name="signup-name" placeholder="Full Name">
+                <div class="error"></div>
+            </div>
+            <div class="input-group">    
+                <input type="email" id="signup-email" name="signup-email" placeholder="Email">
+                <div class="error"></div>
+            </div>
+            <div class="input-group">    
+                <input type="tel" id="signup-mobile" name="signup-mobile" placeholder="Mobile Number">
+                <div class="error"></div>
+            </div>
+            <div class="input-group">   
+                <input type="password" id="signup-password" name="signup-password" placeholder="Password">
+                <div class="error"></div>
+            </div>
+            <button type="submit">Sign Up</button>
+            <div class="link">Already have an account? <a onclick="showLogin()">Login</a></div>
+        </div>
+
+        <div class="container" id="login-container" style="display:none;">
+            <h1>Soruban's Learning</h1>
+            <h2>Login</h2>
+            <div class="input-group">    
+                <input type="email" id="login-email" name="login-email" placeholder="Email">
+                <div class="error"></div>
+            </div>
+            <div class="input-group">    
+                <input type="password" id="login-password" name="login-password" placeholder="Password">
+                <div class="error"></div>
+            </div>
+            <button type="button" onclick="login()">Login</button>
+            <div class="link">Don't have an account? <a onclick="showSignup()">Sign Up</a></div>
+        </div>
+    </form>
+
+    <script src="loginScript.js"></script>
+    
+</body>
+</html>

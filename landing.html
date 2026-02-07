@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <nav class="navbar">
+        <div class="logo">Soruban Tech</div>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            
+            <li class="dropdown">
+                <a href="#">Services ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">Web Design</a></li>
+                    <li><a href="#">App Development</a></li>
+                    <li><a href="#">SEO</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-icon" id="menuIcon">☰</div>
+    </nav>
+
+  <div class="about-section">
+  <h2>Welcome to our online learning platform.</h2>
+  <h2>Choose your career path.</h2>
+</div>
+
+<h2 style="text-align:center">Our Courses</h2>
+<div class="row">
+  <div class="column">
+    <div class="card">
+      <img src="/Learning platform/imgs/html.jpg" alt="HTML" style="width:100%">
+      <div class="container1">
+        <h2>HTML</h2>
+        <h3 class="title">Complete HTML guide</h3>
+        <p>Fee - Rs.499</p>
+        <p><button class="button" data-course="html.html">Pay Now</button></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <img src="/Learning platform/imgs/css.jpg" alt="CSS" style="width:100%">
+      <div class="container1">
+        <h2>CSS</h2>
+        <h3 class="title">Complete CSS guide</h3>
+        <p>Fee - Rs.599</p>
+        <p><button class="button" data-course="css.html">Pay Now</button></p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="column">
+    <div class="card">
+      <img src="/Learning platform/imgs/JS.jpg" alt="JS" style="width:100%">
+      <div class="container1">
+        <h2>JavaScript</h2>
+        <h3 class="title">Complete JavaScript guide</h3>
+        <p>Fee - Rs.699</p>
+        <p><button class="button" data-course="js.html">Pay Now</button></p>
+      </div>
+    </div>
+  </div>
+  <div class="column">
+    <div class="card">
+      <img src="/Learning platform/imgs/Bootstrap (1).jpg" alt="JS" style="width:100%">
+      <div class="container1">
+        <h2>Bootstrap</h2>
+        <h3 class="title">Complete Bootstrap guide</h3>
+        <p>Fee - Rs.499</p>
+        <p><button class="button" data-course="html.html">Pay Now</button></p>
+      </div>
+    </div>
+  </div>
+  <div class="column">
+    <div class="card">
+      <img src="/Learning platform/imgs/node (1).jpg" alt="JS" style="width:100%">
+      <div class="container1">
+        <h2>Node.js</h2>
+        <h3 class="title">Complete Node.js guide</h3>
+        <p>Fee - Rs.599</p>
+        <p><button class="button" data-course="css.html">Pay Now</button></p>
+      </div>
+    </div>
+  </div>
+  <div class="column">
+    <div class="card">
+      <img src="/Learning platform/imgs/sql.jpg" alt="JS" style="width:100%">
+      <div class="container1">
+        <h2>SQL</h2>
+        <h3 class="title">Complete SQL guide</h3>
+        <p>Fee - Rs.699</p>
+        <p><button class="button" data-course="js.html">Pay Now</button></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <p>✅ Payment Successful!</p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+ 
+
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-about">
+            <h3>About Us</h3>
+            <p>Learning made simple and easy.</p>
+        </div>
+        <div class="footer-contact" id="Contact">
+            <h3>Contact</h3>
+            <p>Email: info@example.com</p>
+            <p>Phone: +91 9876543210</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Your Website. All rights reserved.</p>
+    </div>
+</footer>
+
+
+    
+  <!-- <section class="container1">
+    <h2>Welcome to Soruban Tech - Select course</h2>
+
+    <input type="radio" id="html" name="program" value="HTML">
+    <label for="html">HTML</label><br>
+
+    <input type="radio" id="css" name="program" value="CSS">
+    <label for="css">CSS</label><br>
+
+    <input type="radio" id="js" name="program" value="JavaScript">
+    <label for="js">JavaScript</label><br>
+
+    <div id="courseDetails" class="hidden">
+      <p id="courseFee"></p>
+      <button id="payNowBtn">Pay Now</button>
+    </div>
+    </section> -->
+
+    <script src="landingScript.js"></script> 
+</body>
+</html>

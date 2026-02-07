@@ -1,0 +1,407 @@
+/* =========================
+   1. BASIC RESET
+========================= */
+* {
+    margin: 0;
+    padding: 5px;
+}
+ 
+/* =========================
+   2. GLOBAL STYLES
+========================= */
+body {
+    background: linear-gradient(to bottom, #4a90e2, #7b4397);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+h1{
+    /* align-content: center; */
+    text-align: center;
+}
+ 
+/* =========================
+   3. NAVBAR
+========================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #333;
+    color: #fff;
+    width: 100%;
+}
+ 
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+ 
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+ 
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+ 
+.nav-links li a:hover {
+    color: #ff9800;
+}
+ 
+.dropdown {
+    position: relative;
+}
+ 
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #444;
+    list-style: none;
+    padding: 10px 0;
+    min-width: 150px;
+}
+ 
+.dropdown-menu li a {
+    display: block;
+    padding: 8px 15px;
+    color: #fff;
+}
+ 
+.dropdown-menu li a:hover {
+    background: #555;
+}
+ 
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+ 
+.menu-icon {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+ 
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #333;
+        width: 100%;
+        height: 0;
+        overflow: hidden;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        transition: height 0.3s ease;
+    }
+ 
+    .nav-links.open {
+        height: 250px;
+        padding-top: 20px;
+    }
+ 
+    .dropdown:hover .dropdown-menu {
+        display: none;
+    }
+ 
+    .dropdown.open .dropdown-menu {
+        display: block;
+        position: static;
+    }
+ 
+    .menu-icon {
+        display: block;
+    }
+}
+ 
+.main-layout {
+    background: rgba(255, 255, 255, 0.9);
+    display: grid;
+    grid-template-columns: 250px 1fr 250px; /* Left | Center | Right */
+    gap: 20px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 20px auto; /* Center the layout in the page */
+    padding: 20px;
+    box-sizing: border-box;
+}
+ 
+/* Left Side */
+.leftSide {
+    background: linear-gradient(to bottom, #8e24aa, #5e35b1);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+ 
+/* Center Content */
+.content-area {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+ 
+/* Right Side */
+.sidebar {
+    background: linear-gradient(to bottom, #00acc1, #00838f);
+    padding: 20px;
+    border-left: 2px solid #ccc;
+    border-radius: 10px;
+}
+ 
+/* Responsive: stack vertically on small screens */
+@media (max-width: 992px) {
+    .main-layout {
+        grid-template-areas:
+            "main"
+            "leftSide"
+            "sidebar";
+    }
+}
+ 
+ 
+ 
+/* =========================
+   8. SLIDESHOW
+========================= */
+.slideshow-container {
+    width: 1400px;
+    height: auto;
+    position: relative;
+    margin: 0 auto;
+    overflow: hidden;
+}
+ 
+.mySlides {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+ 
+.mySlides img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* fills the space while keeping proportions */
+    display: block;
+}
+ 
+ 
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    font-size: 2rem;
+    padding: 10px;
+    color: white;
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 5px;
+    user-select: none;
+    transform: translateY(-50%);
+}
+ 
+.prev { left: 15px; }
+.next { right: 5px; }
+ 
+.dots-container {
+    text-align: center;
+    margin: 10px 0;
+}
+ 
+.dot {
+    height: 15px;
+    width: 15px;
+    margin: 0 5px;
+    display: inline-block;
+    background-color: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+ 
+.dot.active, .dot:hover {
+    background-color: #717171;
+}
+ 
+.container {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    .accordion {
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+ 
+.accordion.active {
+  background: #2980b9;
+}
+ 
+.panel {
+  display: none; /* start hidden */
+  padding: 12px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+}
+ 
+    .accordion.locked {
+        background-color: gray;
+        cursor: not-allowed;
+    }
+    .accordion:hover:not(.locked) {
+        background-color: #1976D2;
+    }
+    .panel {
+        padding: 10px;
+        display: none;
+        background-color: #f1f1f1;
+    }
+    .quiz p {
+        margin: 10px 0 5px;
+    }
+    .quizResult {
+        font-weight: bold;
+        margin-top: 10px;
+    }
+ 
+    /* Congrats Animation */
+#congrats-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.5s ease-out;
+}
+ 
+.congrats-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 80%;
+  animation: zoomIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+}
+ 
+.congrats-content h2 {
+  color: #ff6b6b;
+  margin-bottom: 1rem;
+}
+ 
+.congrats-content button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.3s;
+}
+ 
+.congrats-content button:hover {
+  background: #3e8e41;
+  transform: scale(1.05);
+}
+ 
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+ 
+@keyframes zoomIn {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+ 
+/* Completed Session Style */
+.accordion.completed {
+  background-color: #e8f5e9;
+  border-left: 4px solid #4CAF50;
+}
+ 
+.accordion.completed::after {
+  content: " ✓ Completed";
+  color: #4CAF50;
+  font-weight: bold;
+}
+/* =========================
+   9. FOOTER
+========================= */
+.footer {
+    background: #222;
+    color: #fff;
+    padding: 40px 20px 20px;
+    font-family: Arial, sans-serif;
+    width: 100%;
+}
+ 
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    margin: auto;
+    gap: 25px;
+}
+ 
+.footer-about, .footer-contact {
+    text-align: center;
+}
+ 
+.footer h3 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+ 
+.footer p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+ 
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    font-size: 0.85rem;
+    margin-top: 20px;
+}
+ 
+@media (max-width: 768px) {
+    .footer-container {
+        text-align: center;
+    }
+ 
+    .footer-about, .footer-links, .footer-contact {
+        margin-bottom: 20px;
+    }
+}

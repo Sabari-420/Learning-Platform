@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to HTML learning</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+  <nav class="navbar">
+        <div class="logo">Soruban Tech</div>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="landing.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            
+            <li class="dropdown">
+                <a href="#">Services ▾</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">Web Design</a></li>
+                    <li><a href="#">App Development</a></li>
+                    <li><a href="#">SEO</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-icon" id="menuIcon">☰</div>
+    </nav>
+    <!-- Top: Full-width slideshow -->
+  <div class="slideshow-container">
+  <div class="mySlides fade">
+  <div class="numbertext">1 / 3</div>
+  <img src="/Learning platform/imgs/css2.jpg" style="width:100%">
+  <div class="text"></div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 3</div>
+  <img src="/Learning platform/imgs/css1.jpg" style="width:100%">
+  <div class="text"></div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">3 / 3</div>
+  <img src="/Learning platform/imgs/html4.jpg" style="width:100%">
+  <div class="text"></div>
+</div>
+
+<a class="prev" onclick="plusSlides(-1)">❮</a>
+<a class="next" onclick="plusSlides(1)">❯</a>
+
+</div>
+
+  <!-- <div style="text-align:center">
+    <span class="dot" onclick="currentSlide(1)"></span> 
+    <span class="dot" onclick="currentSlide(2)"></span> 
+    <span class="dot" onclick="currentSlide(3)"></span> 
+  </div> -->
+
+
+  <div class="main-layout">
+  <aside class="leftSide">
+    <h2>Achieve your career dreams with<br>Soruban's Learning</h2>
+
+    <div class="step">
+        <div class="icon">⚡</div>
+        <div class="label">Career Fairs</div>
+    </div>
+
+    <div class="step">
+        <div class="icon">⚡</div>
+        <div class="label">Job Boards</div>
+    </div>
+
+    <div class="step">
+        <div class="icon">⚡</div>
+        <div class="label">Career Prep Sessions</div>
+    </div>
+
+    <div class="step">
+        <div class="icon">⚡</div>
+        <div class="label">Networking Sessions</div>
+    </div>
+
+    <div class="step">
+        <div class="icon">⚡</div>
+        <div class="label">Hackathons &amp; Live Projects</div>
+    </div>
+
+    <div class="step">
+        <div class="icon">🏆</div>
+        <div class="label highlight">Your Dream Job</div>
+    </div>
+</aside>
+
+ <!-- CENTER -->
+    <main style="flex:1; padding: 20px;">
+      <div class="content-area">
+        <div id="accordionContainer"></div>
+        <div id="podi"></div>
+      </div>
+    </main>
+
+
+    <!-- Right: Recommended Courses -->
+    <aside class="sidebar">
+      <h2>Recommended Courses</h2>
+      <ul>
+        <li><a href="#">HTML for Beginners</a></li>
+        <li><a href="#">CSS Styling Mastery</a></li>
+        <li><a href="#">JavaScript Essentials</a></li>
+        <li><a href="#">Responsive Web Design</a></li>
+        <li><a href="#">Bootstrap Basics</a></li>
+      </ul>
+    </aside>
+  </div>
+
+
+
+  <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-about">
+            <h3>About Us</h3>
+            <p>Learning made simple and easy.</p>
+        </div>
+        <div class="footer-contact" id="Contact">
+            <h3>Contact</h3>
+            <p>Email: info@example.com</p>
+            <p>Phone: +91 9876543210</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Your Website. All rights reserved.</p>
+    </div>
+
+
+
+    <script src="/Learning platform/cssJSScript.js"></script>
+</body>
+</html>
